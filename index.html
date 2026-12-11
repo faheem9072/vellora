@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellora – Couture Dresses &amp; Ethnic Wear</title>
+<meta name="description" content="Hand-finished dresses and festive ethnic wear cut in small batches from mulberry silk, Chanderi, and European linen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement" role="region" aria-label="Store announcements">
+  <span>Autumn / Festive ’26 · Limited Atelier Drop</span>
+  <span class="dot" aria-hidden="true">·</span>
+  <span>Complimentary Express Shipping Above ₹1,999</span>
+</div>
+
+<header class="nav" id="siteHeader">
+  <div class="nav-left">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#collection">Collection</a>
+      <a href="#lookbook">Edits</a>
+      <a href="#story">Atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <a href="#" class="logo" aria-label="Vellora Home">Vellora</a>
+
+  <div class="nav-right">
+    <button class="cart-btn" id="cartBtn" aria-label="Open shopping bag">
+      <span>Bag</span>
+      <span class="cart-badge" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <div class="mobile-nav-head">
+    <span class="logo">Vellora</span>
+    <button class="icon-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+  </div>
+  <nav aria-label="Mobile navigation">
+    <a href="#collection" data-mobile-link>Collection</a>
+    <a href="#lookbook" data-mobile-link>Curated Edits</a>
+    <a href="#story" data-mobile-link>Our Atelier</a>
+    <a href="#contact" data-mobile-link>Private List</a>
+  </nav>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <span class="eyebrow eyebrow-light">Autumn / Festive ’26 · Small-Batch Couture</span>
+      <h1>Dresses cut to be <em>remembered.</em></h1>
+      <p>Hand-finished silhouettes in mulberry silk, Chanderi, and breathable linen—tailored with soft linings that move effortlessly from daylight to candlelit evenings.</p>
+      <div class="hero-actions">
+        <a href="#collection" class="btn">Shop the collection</a>
+        <a href="#story" class="btn-ghost">Explore the atelier</a>
+      </div>
+      <dl class="hero-metrics">
+        <div>
+          <dt>08 Silhouettes</dt>
+          <dd>Limited numbered runs</dd>
+        </div>
+        <div>
+          <dt>Pure Textiles</dt>
+          <dd>Silk, Chanderi &amp; flax</dd>
+        </div>
+        <div>
+          <dt>7-Day Returns</dt>
+          <dd>Complimentary pickup</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero-art">
+      <figure class="hero-frame">
+        <img src="images/hero.jpg" alt="Model wearing Vellora deep emerald silk gown with antique gold embroidery in a sunlit sandstone courtyard" loading="eager">
+        <figcaption class="hero-caption">
+          <span>Signature Edit</span>
+          <strong>Emerald Zari Couture</strong>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pillars" aria-label="Atelier standards">
+    <div class="pillars-inner">
+      <span>Hand-Finished Tailoring</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Small-Batch Production</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Breathable Silk Linings</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Pan-India Express Delivery</span>
+    </div>
+  </section>
+
+  <section id="lookbook" class="edits section">
+    <div class="edits-head">
+      <span class="eyebrow">Curated Moods</span>
+      <h2>Dressed for every hour.</h2>
+    </div>
+    <div class="edits-grid">
+      <button class="edit-tile" data-jump-cat="day" type="button">
+        <img src="images/linen-shirt.jpg" alt="Model in Vellora Linen Shirt Dress" loading="lazy">
+        <div class="edit-overlay">
+          <span>01 · Daylight</span>
+          <h3>Sunlit Linens &amp; Wraps</h3>
+        </div>
+      </button>
+      <button class="edit-tile" data-jump-cat="evening" type="button">
+        <img src="images/midnight-satin.jpg" alt="Model in Vellora Midnight Satin Gown" loading="lazy">
+        <div class="edit-overlay">
+          <span>02 · After Hours</span>
+          <h3>Liquid Satin &amp; Chiffon</h3>
+        </div>
+      </button>
+      <button class="edit-tile" data-jump-cat="festive" type="button">
+        <img src="images/gold-anarkali.jpg" alt="Model in Vellora Gold Thread Anarkali" loading="lazy">
+        <div class="edit-overlay">
+          <span>03 · Celebration</span>
+          <h3>Zari &amp; Pearl Craft</h3>
+        </div>
+      </button>
+    </div>
+  </section>
+
+  <section id="collection" class="section collection">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Ready to Wear</span>
+        <h2>The collection <span class="count-pill" id="visibleCount">8 pieces</span></h2>
+      </div>
+      <div class="controls">
+        <div class="filters" id="filters" role="group" aria-label="Filter by occasion">
+          <button class="active" data-f="all" type="button">All</button>
+          <button data-f="day" type="button">Day</button>
+          <button data-f="evening" type="button">Evening</button>
+          <button data-f="festive" type="button">Festive</button>
+        </div>
+        <label class="sort-wrap">
+          <span class="sr-only">Sort products</span>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="story-media">
+      <figure class="atelier-frame">
+        <img src="images/atelier.jpg" alt="Vellora atelier dressmaker form draped in emerald silk and gold zari embroidery" loading="lazy">
+        <figcaption>Studio Craft · Hand-draped &amp; checked piece by piece</figcaption>
+      </figure>
+    </div>
+    <div class="story-content">
+      <span class="eyebrow">Our Philosophy</span>
+      <h2>Made slowly, worn often.</h2>
+      <p>Every Vellora silhouette is cut in small numbered batches, hand-finished by master tailors, and lined in breathable cotton-silk so the inside feels as effortless as the drape outside. We keep our range focused so each dress earns a permanent place in your wardrobe.</p>
+      <ul class="facts">
+        <li>
+          <strong>Small batches</strong>
+          <span>Zero mass runs, zero excess inventory—each fabric lot is thoughtfully limited.</span>
+        </li>
+        <li>
+          <strong>Easy 7-day returns</strong>
+          <span>Complimentary doorstep pickup and size exchanges, no questions asked.</span>
+        </li>
+        <li>
+          <strong>Free express delivery</strong>
+          <span>Complimentary insured shipping across India on orders above ₹1,999.</span>
+        </li>
+      </ul>
+      <blockquote class="client-quote">
+        “The Emerald Wrap Dress drapes like custom couture—lightweight, luminous in daylight, and impeccably finished inside.”
+        <cite>— Ananya R., Bengaluru</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="section news">
+    <div class="news-box">
+      <span class="eyebrow">The Private List</span>
+      <h2>First look at new arrivals</h2>
+      <p>Receive quiet invitations to seasonal previews, limited zari restocks, and private trunk shows.</p>
+      <form id="newsForm">
+        <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+        <button class="btn" type="submit">Join the list</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <a href="#" class="logo">Vellora</a>
+      <p>Dresses &amp; Ethnic Wear crafted in small batches with natural silks, hand embroidery, and quiet restraint.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Explore</h4>
+        <a href="#collection">The Collection</a>
+        <a href="#lookbook">Curated Edits</a>
+        <a href="#story">Our Atelier</a>
+      </div>
+      <div>
+        <h4>Client Care</h4>
+        <a href="#contact">Private List</a>
+        <a href="mailto:hello@vellora.example">hello@vellora.example</a>
+        <span>Mon–Sat · 10 AM – 7 PM IST</span>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="#contact">Instagram</a>
+        <a href="#contact">WhatsApp Concierge</a>
+        <span>Bengaluru · Mumbai · Kochi</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Vellora Atelier. All rights reserved.</span>
+    <span>Crafted for timeless wardrobes</span>
+  </div>
+</footer>
+
+<!-- Quick-View Modal -->
+<div class="modal-backdrop" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="icon-close modal-close" id="modalClose" aria-label="Close quick view">&times;</button>
+    <div class="modal-media">
+      <img id="modalImg" src="" alt="">
+    </div>
+    <div class="modal-body">
+      <span class="eyebrow" id="modalMeta"></span>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-price" id="modalPrice"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="size-block">
+        <div class="size-head">
+          <span>Select Size</span>
+          <button type="button" class="link-btn" id="sizeGuideBtn">Size guide</button>
+        </div>
+        <div class="size-pills" id="modalSizes" role="radiogroup" aria-label="Select dress size"></div>
+        <div class="size-guide" id="sizeGuidePanel" hidden>
+          <p><strong>XS</strong> Bust 32" · Waist 26" &nbsp;|&nbsp; <strong>S</strong> Bust 34" · Waist 28" &nbsp;|&nbsp; <strong>M</strong> Bust 36" · Waist 30" &nbsp;|&nbsp; <strong>L</strong> Bust 38" · Waist 32" &nbsp;|&nbsp; <strong>XL</strong> Bust 40" · Waist 34"</p>
+        </div>
+      </div>
+
+      <button type="button" class="btn modal-add" id="modalAddBtn">Add to bag</button>
+      <ul class="modal-perks">
+        <li>Hand-finished to order · Dispatches within 24–48 hours</li>
+        <li>Complimentary express delivery above ₹1,999 · 7-day easy returns</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Slide-Over Shopping Bag Drawer -->
+<div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="bagDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bagHeading">
+  <div class="drawer-head">
+    <h2 id="bagHeading">Your Bag <span id="drawerCountLabel">(0)</span></h2>
+    <button class="icon-close" id="bagClose" aria-label="Close shopping bag">&times;</button>
+  </div>
+
+  <div class="shipping-meter" id="shippingMeter">
+    <p id="shippingMsg">Complimentary express shipping on orders above ₹1,999.</p>
+    <div class="meter-track"><div class="meter-fill" id="shippingFill"></div></div>
+  </div>
+
+  <div class="drawer-body" id="bagItems"></div>
+
+  <div class="drawer-foot" id="bagFooter">
+    <div class="subtotal-row">
+      <span>Subtotal</span>
+      <strong id="bagSubtotal">₹0</strong>
+    </div>
+    <p class="tax-note">Taxes included. Free gift wrapping available at confirmation.</p>
+    <button type="button" class="btn checkout-btn" id="checkoutBtn">Complete Order</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
